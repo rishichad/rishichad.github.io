@@ -1,42 +1,78 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aspiring Chads</title>
+<title>ASPIRING CHADS | RISHI.CHAD</title>
 <style>
-* {box-sizing:border-box}
-body {
-  margin:0;
-  background:#080808;
-  color:white;
-  font-family:Arial,sans-serif;
-  text-align:center;
-}
-nav {padding:25px;color:#aaa}
-h1 {font-size:55px;margin-top:130px}
-h1 span {color:#a855f7}
-p {color:#aaa;font-size:17px}
-.btn {
- display:inline-block;
- margin-top:25px;
- padding:14px 28px;
- background:#a855f7;
- color:white;
- text-decoration:none;
- border-radius:30px;
-}
-section {padding:70px 20px}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth}
+body{background:#08080c;color:white;font-family:Arial,sans-serif}
+nav{display:flex;justify-content:space-between;align-items:center;padding:25px 8%;position:sticky;top:0;background:#08080cee;backdrop-filter:blur(12px);z-index:5}
+.logo{font-size:22px;font-weight:900;letter-spacing:2px}
+.logo span,.purple{color:#a855f7}
+nav a{color:#aaa;text-decoration:none;margin-left:22px;font-size:13px}
+nav a:hover{color:#a855f7}
+.hero{min-height:85vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px}
+.tag{color:#a855f7;letter-spacing:5px;font-size:12px;margin-bottom:25px}
+h1{font-size:clamp(42px,9vw,90px);font-weight:900;letter-spacing:-3px}
+.hero p{color:#999;margin-top:20px;line-height:1.8}
+.btn{display:inline-block;margin-top:30px;padding:15px 28px;background:#a855f7;color:white;text-decoration:none;border-radius:5px;font-weight:bold;transition:.3s}
+.btn:hover{background:#9333ea;transform:translateY(-4px)}
+section{padding:90px 9%;text-align:center}
+h2{font-size:36px;margin-bottom:25px}
+.desc{max-width:650px;margin:auto;color:#999;line-height:1.9}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:20px;margin-top:40px}
+.card{background:#12121a;border:1px solid #252530;padding:35px 20px;border-radius:12px;transition:.3s}
+.card:hover{border-color:#a855f7;transform:translateY(-7px)}
+.card h3{color:#c084fc;margin-bottom:15px}
+.card p{color:#999;line-height:1.7;font-size:14px}
+footer{padding:35px;text-align:center;color:#777;border-top:1px solid #222}
+@media(max-width:600px){nav{padding:20px 5%}nav a{margin-left:9px;font-size:11px}.logo{font-size:16px}section{padding:70px 6%}}
 </style>
 </head>
 <body>
-<nav>ASPIRING CHADS</nav>
-<h1>WELCOME TO <span>MY WORLD.</span></h1>
-<p>Dream big. Work hard. Stay different.</p>
-<a class="btn" href="#about">Explore More</a>
+<nav>
+<div class="logo">ASPIRING<span> CHADS.</span></div>
+<div>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT</a>
+<a href="#goals">GOALS</a>
+</div>
+</nav>
+
+<div class="hero" id="home">
+<div class="tag">WELCOME TO MY WORLD</div>
+<h1>DREAM BIG.<br><span class="purple">STAY DIFFERENT.</span></h1>
+<p>Not here to fit in. Here to build my own identity.<br>Welcome to ASPIRING CHADS.</p>
+<a href="#about" class="btn">EXPLORE MY WORLD ↗</a>
+</div>
+
 <section id="about">
-<h2>ABOUT ME</h2>
-<p>Welcome to my personal portfolio.</p>
+<div class="tag">01 / INTRODUCTION</div>
+<h2>ABOUT <span class="purple">ME</span></h2>
+<p class="desc">I'm Rishi. Welcome to my personal space. A place where ambition meets creativity, and every day is another opportunity to grow.</p>
 </section>
+
+<section id="goals">
+<div class="tag">02 / MY JOURNEY</div>
+<h2>MY <span class="purple">VISION</span></h2>
+<div class="cards">
+<div class="card"><h3>AMBITION</h3><p>Think beyond limits and aim higher.</p></div>
+<div class="card"><h3>DISCIPLINE</h3><p>Consistency creates progress.</p></div>
+<div class="card"><h3>CREATIVITY</h3><p>Create something unique and meaningful.</p></div>
+</div>
+</section>
+
+<section id="contact">
+<div class="tag">03 / CONNECT</div>
+<h2>STAY <span class="purple">CONNECTED</span></h2>
+<p class="desc">More coming soon. This is just the beginning.</p>
+</section>
+
+<footer>
+<p>© 2026 ASPIRING CHADS. ALL RIGHTS RESERVED.</p>
+<p style="margin-top:10px">Designed with ambition. | RISHI.CHAD</p>
+</footer>
 </body>
 </html>
