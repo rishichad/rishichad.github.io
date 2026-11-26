@@ -1,0 +1,251 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASPIRING CHADS | RISHI.CHAD</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #08080d;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #0d0d15;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #252039;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: #b58aff;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #b58aff;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle at center, #25123e, #08080d 65%);
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 85px);
+    font-weight: 900;
+    letter-spacing: 4px;
+}
+
+.hero h1 span {
+    color: #b58aff;
+}
+
+.hero p {
+    color: #aaa;
+    margin-top: 20px;
+    font-size: 17px;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 14px 30px;
+    background: #9b65ff;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #7a3ee0;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 85px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 35px;
+    margin-bottom: 25px;
+}
+
+.section-title span {
+    color: #b58aff;
+}
+
+.description {
+    color: #aaa;
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 22px;
+    margin-top: 45px;
+}
+
+.card {
+    background: #12111c;
+    border: 1px solid #302345;
+    border-radius: 16px;
+    padding: 35px 20px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: #a879ff;
+    box-shadow: 0 0 25px #8d4cff22;
+}
+
+.card h3 {
+    color: #c5a5ff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.contact {
+    background: #100d19;
+}
+
+.contact a {
+    color: #c5a5ff;
+    text-decoration: none;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    color: #777;
+    border-top: 1px solid #252039;
+    font-size: 13px;
+}
+
+@media(max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 65px 7%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">ASPIRING CHADS.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#vision">Vision</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>ASPIRING <span>CHADS</span></h1>
+    <p>Not born extraordinary. Built through discipline, ambition and consistency.</p>
+    <a href="#about" class="btn">EXPLORE MORE</a>
+</div>
+
+<section id="about">
+    <h2 class="section-title">ABOUT <span>US</span></h2>
+    <p class="description">
+        ASPIRING CHADS is a mindset. A place for ambitious individuals
+        who believe in self-growth, discipline and becoming better
+        every single day. We don't chase perfection. We chase progress.
+    </p>
+</section>
+
+<section id="vision">
+    <h2 class="section-title">OUR <span>VISION</span></h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>DISCIPLINE</h3>
+            <p>Building habits that create a stronger future.</p>
+        </div>
+
+        <div class="card">
+            <h3>AMBITION</h3>
+            <p>Thinking bigger, dreaming higher and taking action.</p>
+        </div>
+
+        <div class="card">
+            <h3>CONSISTENCY</h3>
+            <p>Showing up every day, even when it's difficult.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2 class="section-title">GET IN <span>TOUCH</span></h2>
+    <p class="description">
+        Have an idea or want to connect?
+        Reach out and let's build something meaningful.
+    </p>
+    <a href="mailto:your-email@example.com" class="btn">CONTACT ME</a>
+</section>
+
+<footer>
+    © 2026 ASPIRING CHADS. All Rights Reserved.
+    <br><br>
+    BUILT WITH AMBITION.
+</footer>
+
+</body>
+</html>
