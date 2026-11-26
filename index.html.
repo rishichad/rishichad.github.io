@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aspiring Chads</title>
+<style>
+* {box-sizing:border-box}
+body {
+  margin:0;
+  background:#080808;
+  color:white;
+  font-family:Arial,sans-serif;
+  text-align:center;
+}
+nav {padding:25px;color:#aaa}
+h1 {font-size:55px;margin-top:130px}
+h1 span {color:#a855f7}
+p {color:#aaa;font-size:17px}
+.btn {
+ display:inline-block;
+ margin-top:25px;
+ padding:14px 28px;
+ background:#a855f7;
+ color:white;
+ text-decoration:none;
+ border-radius:30px;
+}
+section {padding:70px 20px}
+</style>
+</head>
+<body>
+<nav>ASPIRING CHADS</nav>
+<h1>WELCOME TO <span>MY WORLD.</span></h1>
+<p>Dream big. Work hard. Stay different.</p>
+<a class="btn" href="#about">Explore More</a>
+<section id="about">
+<h2>ABOUT ME</h2>
+<p>Welcome to my personal portfolio.</p>
+</section>
+</body>
+</html>
