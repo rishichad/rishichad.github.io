@@ -1,10 +1,12 @@
 
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ASPIRING CHADS | RISHI.CHAD</title>
+<title>ASPIRING CHADS | RISHI</title>
+<meta name="description" content="ASPIRING CHADS - Discipline. Ambition. Consistency.">
 
 <style>
 * {
@@ -14,166 +16,247 @@
     scroll-behavior: smooth;
 }
 
+:root {
+    --purple: #a875ff;
+    --bg: #08070d;
+    --panel: #15111f;
+    --muted: #aaa4b5;
+}
+
 body {
-    background: #08080d;
+    background: var(--bg);
     color: white;
     font-family: Arial, sans-serif;
 }
 
 header {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 25px 8%;
-    background: #0d0d15;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    border-bottom: 1px solid #252039;
+    padding: 20px 8%;
+    background: rgba(8,7,13,.95);
+    border-bottom: 1px solid #302342;
+    backdrop-filter: blur(15px);
 }
 
 .logo {
-    font-size: 22px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
     font-weight: 900;
     letter-spacing: 2px;
-    color: #b58aff;
+}
+
+.logo-mark {
+    width: 40px;
+    height: 40px;
+    display: grid;
+    place-items: center;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#c09aff,#6935ca);
+    box-shadow: 0 0 20px #a875ff55;
+    font-size: 19px;
+}
+
+.logo span {
+    color: var(--purple);
+}
+
+nav {
+    display: flex;
+    gap: 22px;
 }
 
 nav a {
     color: #ddd;
     text-decoration: none;
-    margin-left: 25px;
     font-size: 14px;
+    transition: .3s;
 }
 
 nav a:hover {
-    color: #b58aff;
+    color: var(--purple);
 }
 
 .hero {
-    min-height: 85vh;
+    min-height: 88vh;
     display: flex;
     flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 30px;
-    background: radial-gradient(circle at center, #25123e, #08080d 65%);
+    padding: 60px 20px;
+    background: radial-gradient(ellipse at center,#32184f,#08070d 70%);
+}
+
+.profile {
+    width: 165px;
+    height: 165px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid var(--purple);
+    padding: 5px;
+    box-shadow: 0 0 35px #a875ff66;
+    margin-bottom: 30px;
+}
+
+.eyebrow {
+    color: #d8c2ff;
+    letter-spacing: 5px;
+    font-size: 12px;
+    margin-bottom: 20px;
 }
 
 .hero h1 {
-    font-size: clamp(42px, 8vw, 85px);
+    font-size: clamp(42px,8vw,85px);
     font-weight: 900;
-    letter-spacing: 4px;
+    letter-spacing: 3px;
 }
 
 .hero h1 span {
-    color: #b58aff;
+    color: var(--purple);
 }
 
 .hero p {
-    color: #aaa;
-    margin-top: 20px;
-    font-size: 17px;
+    color: var(--muted);
     max-width: 550px;
-    line-height: 1.7;
+    line-height: 1.8;
+    margin-top: 20px;
+}
+
+.buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 30px;
 }
 
 .btn {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 14px 30px;
-    background: #9b65ff;
+    padding: 14px 27px;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#b78aff,#713bd0);
     color: white;
     text-decoration: none;
-    border-radius: 30px;
     font-weight: bold;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .btn:hover {
-    background: #7a3ee0;
     transform: translateY(-4px);
+    box-shadow: 0 8px 25px #a875ff55;
+}
+
+.outline {
+    background: transparent;
+    border: 1px solid var(--purple);
 }
 
 section {
-    padding: 85px 10%;
+    padding: 85px 9%;
     text-align: center;
 }
 
-.section-title {
-    font-size: 35px;
+.heading {
+    font-size: 36px;
     margin-bottom: 25px;
 }
 
-.section-title span {
-    color: #b58aff;
+.heading span {
+    color: var(--purple);
 }
 
 .description {
-    color: #aaa;
     max-width: 750px;
     margin: auto;
-    line-height: 1.8;
-    font-size: 16px;
+    color: var(--muted);
+    line-height: 1.9;
 }
 
 .cards {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
     gap: 22px;
     margin-top: 45px;
 }
 
 .card {
-    background: #12111c;
-    border: 1px solid #302345;
-    border-radius: 16px;
+    background: var(--panel);
+    border: 1px solid #33264b;
+    border-radius: 18px;
     padding: 35px 20px;
-    transition: 0.3s;
+    transition: .3s;
 }
 
 .card:hover {
     transform: translateY(-8px);
-    border-color: #a879ff;
-    box-shadow: 0 0 25px #8d4cff22;
+    border-color: var(--purple);
+    box-shadow: 0 10px 30px #a875ff22;
 }
 
-.card h3 {
-    color: #c5a5ff;
+.card .symbol {
+    font-size: 30px;
     margin-bottom: 15px;
 }
 
+.card h3 {
+    color: #d8c2ff;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
 .card p {
-    color: #aaa;
-    line-height: 1.6;
+    color: var(--muted);
+    line-height: 1.7;
 }
 
 .contact {
     background: #100d19;
 }
 
-.contact a {
-    color: #c5a5ff;
+.instagram {
+    display: inline-block;
+    margin-top: 30px;
+    color: #d8c2ff;
     text-decoration: none;
+    border: 1px solid var(--purple);
+    padding: 13px 25px;
+    border-radius: 30px;
+    transition: .3s;
+}
+
+.instagram:hover {
+    background: var(--purple);
+    color: white;
 }
 
 footer {
-    padding: 25px;
     text-align: center;
+    padding: 30px 15px;
     color: #777;
-    border-top: 1px solid #252039;
+    border-top: 1px solid #302342;
     font-size: 13px;
+    line-height: 2;
 }
 
-@media(max-width: 600px) {
+footer span {
+    color: var(--purple);
+}
+
+@media(max-width:600px) {
     header {
         flex-direction: column;
         gap: 18px;
     }
 
+    nav {
+        gap: 14px;
+    }
+
     nav a {
-        margin: 0 8px;
         font-size: 12px;
     }
 
@@ -187,7 +270,11 @@ footer {
 <body>
 
 <header>
-    <div class="logo">ASPIRING CHADS.</div>
+    <div class="logo">
+        <div class="logo-mark">AC</div>
+        <div>ASPIRING <span>CHADS.</span></div>
+    </div>
+
     <nav>
         <a href="#home">Home</a>
         <a href="#about">About</a>
@@ -196,54 +283,91 @@ footer {
     </nav>
 </header>
 
+<main>
+
 <div class="hero" id="home">
+
+    <img src="profile.jpg"
+         alt="Rishi profile photo"
+         class="profile"
+         onerror="this.style.display='none'">
+
+    <div class="eyebrow">WELCOME TO MY WORLD</div>
+
     <h1>ASPIRING <span>CHADS</span></h1>
-    <p>Not born extraordinary. Built through discipline, ambition and consistency.</p>
-    <a href="#about" class="btn">EXPLORE MORE</a>
+
+    <p>
+        Not born extraordinary. Built through discipline,
+        ambition and consistency. Every day is a new chance
+        to become better.
+    </p>
+
+    <div class="buttons">
+        <a href="#about" class="btn">EXPLORE MORE</a>
+
+        <a href="https://instagram.com/rishiziiz"
+           target="_blank"
+           rel="noopener"
+           class="btn outline">INSTAGRAM ↗</a>
+    </div>
 </div>
 
 <section id="about">
-    <h2 class="section-title">ABOUT <span>US</span></h2>
+    <h2 class="heading">ABOUT <span>ME</span></h2>
+
     <p class="description">
-        ASPIRING CHADS is a mindset. A place for ambitious individuals
-        who believe in self-growth, discipline and becoming better
-        every single day. We don't chase perfection. We chase progress.
+        Welcome to ASPIRING CHADS. A personal space built
+        around self-growth, creativity, discipline and ambition.
+        The journey is about progress, not perfection.
     </p>
 </section>
 
 <section id="vision">
-    <h2 class="section-title">OUR <span>VISION</span></h2>
+    <h2 class="heading">OUR <span>MINDSET</span></h2>
 
     <div class="cards">
+
         <div class="card">
+            <div class="symbol">⚡</div>
             <h3>DISCIPLINE</h3>
-            <p>Building habits that create a stronger future.</p>
+            <p>Build habits that create a stronger future.</p>
         </div>
 
         <div class="card">
+            <div class="symbol">✦</div>
             <h3>AMBITION</h3>
-            <p>Thinking bigger, dreaming higher and taking action.</p>
+            <p>Dream bigger and keep moving forward.</p>
         </div>
 
         <div class="card">
+            <div class="symbol">♛</div>
             <h3>CONSISTENCY</h3>
-            <p>Showing up every day, even when it's difficult.</p>
+            <p>Small improvements every day matter.</p>
         </div>
+
     </div>
 </section>
 
 <section class="contact" id="contact">
-    <h2 class="section-title">GET IN <span>TOUCH</span></h2>
+    <h2 class="heading">LET'S <span>CONNECT</span></h2>
+
     <p class="description">
-        Have an idea or want to connect?
-        Reach out and let's build something meaningful.
+        Follow my journey and connect with me on Instagram.
     </p>
-    <a href="mailto:your-email@example.com" class="btn">CONTACT ME</a>
+
+    <a class="instagram"
+       href="https://instagram.com/rishiziiz"
+       target="_blank"
+       rel="noopener">
+       @RISHIZIIZ ↗
+    </a>
 </section>
 
+</main>
+
 <footer>
-    © 2026 ASPIRING CHADS. All Rights Reserved.
-    <br><br>
+    © 2026 <span>ASPIRING CHADS</span>. All Rights Reserved.
+    <br>
     BUILT WITH AMBITION.
 </footer>
 
